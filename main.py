@@ -1,6 +1,8 @@
 from events_scraper import EventsScraper
 from deals_scraper import DealsScraper
 
+import utils.transport
+import utils.session
 def scrape_events_example():
     """Example: Scrape events from a website"""
     scraper = EventsScraper(headless=False)
